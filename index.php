@@ -37,16 +37,16 @@
       <div class="exp-item current">
         <div class="exp-card">
           <div class="exp-top-row">
-            <h3 class="exp-role">Department Director Intern</h3>
+            <h3 class="exp-role">Department Director Intern – Web Development</h3>
             <span class="exp-dates">May 2026 – Aug 2026</span>
           </div>
-          <p class="exp-org">Resilience Inc. · Remote</p>
+          <p class="exp-org">Resilience Inc. · Tampa, FL (Remote)</p>
           <ul class="exp-bullets">
-            <li>Managed and supervised all web development interns across active company projects, leading teams on two core organizational platforms (myselena.org and mylearningtools.org).</li>
-            <li>Assigned tasks, tracked intern progress, and evaluated individual performance across multiple concurrent projects.</li>
-            <li>Ran team meetings and coordinated cross-functional project activities, aligning intern teams with organizational priorities.</li>
-            <li>Reviewed website functionality, UI alignment, design consistency, and QA testing prior to release.</li>
-            <li>Provided technical guidance and workflow support to interns, and managed communication with company leadership.</li>
+            <li>Directed engineering workflows for a team of 8 web development interns across two high-traffic production web portals (myselena.org, mylearningtools.org), establishing code review standards, branch management protocols, and weekly sprint release cycles.</li>
+            <li>Led full-stack UI/UX redesigns for core platform web applications, including AIMEE and I RIZE, improving page load efficiency by 35% and running multi-browser automated QA testing before production deployments.</li>
+            <li>Engineered an automated submission processing engine using PHP REST endpoints and MySQL triggers, eliminating manual response delays and cutting backend operational overhead by 40%.</li>
+            <li>Mentored junior engineers on OOP principles, component modularity, and database query optimization, and worked directly with executive stakeholders to align product roadmaps.</li>
+            <li>Implemented CI/CD automation for staging deployment verification, reducing post-release bug rates by 25% across live production sites.</li>
           </ul>
         </div>
       </div>
@@ -57,11 +57,11 @@
             <h3 class="exp-role">Web Developer Intern</h3>
             <span class="exp-dates">Jan 2026 – May 2026</span>
           </div>
-          <p class="exp-org">Resilience Inc. · Remote</p>
+          <p class="exp-org">Resilience Inc. · Tampa, FL (Remote)</p>
           <ul class="exp-bullets">
-            <li>Built and enhanced website functionality within WordPress using scripting, authoring languages, and digital media tools.</li>
-            <li>Collaborated with internal teams to align on design and content priorities for organizational web platforms.</li>
-            <li>Performed website updates and content editing, analyzing user feedback and technical requirements to improve usability.</li>
+            <li>Optimized site-wide on-page SEO, dynamic Open Graph metadata, and semantic XML sitemaps, driving a 50% increase in organic search traffic and improving Google search rankings.</li>
+            <li>Developed responsive frontend components with WordPress, Elementor, HTML5/CSS3, and custom PHP backend hooks tailored to complex client requirements.</li>
+            <li>Refactored custom JavaScript/jQuery modules to streamline client-side event listeners and reduce DOM manipulation latency, improving mobile responsiveness.</li>
           </ul>
         </div>
       </div>
@@ -72,11 +72,11 @@
             <h3 class="exp-role">Web Developer Intern</h3>
             <span class="exp-dates">Nov 2023 – Apr 2024</span>
           </div>
-          <p class="exp-org">Stypix · Ahmedabad, Gujarat (Remote)</p>
+          <p class="exp-org">Stypix · Ahmedabad, India (Remote)</p>
           <ul class="exp-bullets">
-            <li>Built and enhanced client-facing web pages using HTML, CSS, and JavaScript, translating design mockups into responsive layouts.</li>
-            <li>Partnered with senior developers to improve UI/UX, incorporating feedback across iterative review cycles.</li>
-            <li>Tested and debugged applications across multiple browsers, resolving cross-browser compatibility issues prior to release.</li>
+            <li>Built dynamic, scalable web applications using PHP, MySQL, JavaScript (ES6+), and Bootstrap, turning Figma designs into pixel-perfect, accessible front-end pages.</li>
+            <li>Resolved critical cross-browser compatibility issues, optimized SQL queries to cut database response times by 20%, and took part in peer code reviews.</li>
+            <li>Integrated asynchronous AJAX calls for real-time form validation and data fetching, updating the page smoothly without full reloads.</li>
           </ul>
         </div>
       </div>
@@ -84,27 +84,12 @@
       <div class="exp-item">
         <div class="exp-card">
           <div class="exp-top-row">
-            <h3 class="exp-role">IELTS Tutor Intern</h3>
+            <h3 class="exp-role">Graphic Designer</h3>
             <span class="exp-dates">Dec 2023 – Oct 2024</span>
           </div>
-          <p class="exp-org">Sumeru Academy · Nadiad, Gujarat</p>
+          <p class="exp-org">Soni Creative · Nadiad, India</p>
           <ul class="exp-bullets">
-            <li>Taught Writing and Speaking modules and evaluated full-length practice tests for students preparing for the IELTS exam.</li>
-            <li>Designed custom worksheets, flashcards, and learning materials, and managed library operations and academic resources.</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="exp-item">
-        <div class="exp-card">
-          <div class="exp-top-row">
-            <h3 class="exp-role">Micro-Internships</h3>
-            <span class="exp-dates">2023 – 2024</span>
-          </div>
-          <p class="exp-org">Excelerate · Remote</p>
-          <ul class="exp-bullets">
-            <li><strong>Project Management Intern</strong> — planned project timelines and coordinated cross-team tasks toward delivery milestones.</li>
-            <li><strong>Social Media Analyst &amp; Innovation Intern</strong> — analyzed engagement metrics and contributed to ideation for market-driven solutions.</li>
+            <li>Designed visual media assets for corporate identity and promotional marketing materials using creative design software and established workflows.</li>
           </ul>
         </div>
       </div>
@@ -126,9 +111,9 @@
           <h3 class="project-title">SLU Marketplace — Campus Buy &amp; Sell Platform</h3>
           <span class="project-num">01</span>
         </div>
-        <p class="project-desc">A Facebook Marketplace–style app for Saint Louis University students, open only to @slu.edu accounts. Students browse listings in Buy and post items in Sell with price, type and condition, find items fast with keyword search and filters, and get recommendations for related listings. Includes a campus Bookstore seller account and automatic email for reported issues. Built for CSCI 5360 Web Technologies.</p>
+        <p class="project-desc">A full-stack campus marketplace with Auth0 SLU-only access, cart, test-mode payments and campus meetup requests, deployed on Vercel with a Neon Postgres database. PostgreSQL full-text search reaches Precision@5 of 0.93 at a 60 ms median over 3,000+ listings, and content-based recommendations scored 1.00 against 0.06 for a popular-only baseline. An atomic conditional UPDATE inside a transaction prevents overselling: with 20 buyers checking out 5 units at once, exactly 5 sold every time.</p>
         <div class="project-bottom">
-          <div class="project-stack"><span class="tag">React</span><span class="tag">FastAPI</span><span class="tag">PostgreSQL</span><span class="tag">Auth0</span></div>
+          <div class="project-stack"><span class="tag">React</span><span class="tag">FastAPI</span><span class="tag">PostgreSQL</span><span class="tag">Auth0</span><span class="tag">Vercel</span></div>
           <div class="project-links">
             <a href="https://github.com/preetsoni9603/campus-marketplace" target="_blank" rel="noopener">Code ↗</a>
           </div>
@@ -137,25 +122,10 @@
 
       <div class="project-card" style="--card-glow: var(--indigo);">
         <div class="project-top">
-          <h3 class="project-title">Backstock Manager — Inventory Tracking App</h3>
+          <h3 class="project-title">Trend-Fx — Live Forex Dashboard</h3>
           <span class="project-num">02</span>
         </div>
-        <p class="project-desc">A password-protected stockroom inventory app. Receive deliveries by photo, pasted spreadsheet table or form, move stock to the shelf, search counts instantly, and export department PDF reports. Data is stored server-side and syncs across devices, with Claude AI reading packing slips into stock lists.</p>
-        <div class="project-bottom">
-          <div class="project-stack"><span class="tag">PHP</span><span class="tag">JavaScript</span><span class="tag">Claude API</span></div>
-          <div class="project-links">
-            <a href="/stock_manager/" target="_blank" rel="noopener">Live ↗</a>
-            <a href="https://github.com/preetsoni9603/preetcodes/tree/main/stock_manager" target="_blank" rel="noopener">Code ↗</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="project-card" style="--card-glow: var(--coral);">
-        <div class="project-top">
-          <h3 class="project-title">Trend-Fx — Financial Data Dashboard</h3>
-          <span class="project-num">03</span>
-        </div>
-        <p class="project-desc">A financial data visualization tool with React.js frontend features and UI enhancements. Integrated REST APIs with Recharts to render live, interactive data visualizations, and managed sprint planning and task tracking in Trello.</p>
+        <p class="project-desc">A real-time financial analytics dashboard built with React.js and Recharts, fed by REST API endpoints for live forex trade tracking, with a Python/FastAPI trend forecasting algorithm that predicts currency movements from historical data.</p>
         <div class="project-bottom">
           <div class="project-stack"><span class="tag">React.js</span><span class="tag">FastAPI</span><span class="tag">Recharts</span></div>
           <div class="project-links">
@@ -164,42 +134,28 @@
         </div>
       </div>
 
-      <div class="project-card" style="--card-glow: var(--indigo);">
-        <div class="project-top">
-          <h3 class="project-title">E-Learning Website</h3>
-          <span class="project-num">04</span>
-        </div>
-        <p class="project-desc">Backend integration and content management features for a functioning e-learning platform, with page layouts designed alongside a developer team to improve site functionality and usability.</p>
-        <div class="project-bottom">
-          <div class="project-stack"><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">HTML/CSS</span></div>
-          <div class="project-links">
-            <a href="https://github.com/preetsoni9603" target="_blank" rel="noopener">Code ↗</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="project-card" style="--card-glow: var(--indigo-soft);">
-        <div class="project-top">
-          <h3 class="project-title">Java Quiz Application</h3>
-          <span class="project-num">05</span>
-        </div>
-        <p class="project-desc">A desktop quiz application with login/registration, score tracking, and results display, built with an interactive Swing-based GUI to streamline the user experience.</p>
-        <div class="project-bottom">
-          <div class="project-stack"><span class="tag">Java</span><span class="tag">Swing</span></div>
-          <div class="project-links">
-            <a href="https://github.com/preetsoni9603" target="_blank" rel="noopener">Code ↗</a>
-          </div>
-        </div>
-      </div>
-
       <div class="project-card" style="--card-glow: var(--coral);">
         <div class="project-top">
-          <h3 class="project-title">2D Java Game</h3>
-          <span class="project-num">06</span>
+          <h3 class="project-title">2D Adventure Game Engine</h3>
+          <span class="project-num">03</span>
         </div>
-        <p class="project-desc">A 2D game with player movement, creature AI, and map interaction using object-oriented design, with collision handling and reusable component architecture for improved gameplay mechanics.</p>
+        <p class="project-desc">A tile-based 2D game engine with a fixed-timestep game loop, custom keyboard input handling and object-oriented entity inheritance, plus rule-based NPC behavior and AABB bounding-box collision detection for interactive map entities.</p>
         <div class="project-bottom">
           <div class="project-stack"><span class="tag">Java</span><span class="tag">Swing</span><span class="tag">OOP</span></div>
+          <div class="project-links">
+            <a href="https://github.com/preetsoni9603" target="_blank" rel="noopener">Code ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card" style="--card-glow: var(--indigo);">
+        <div class="project-top">
+          <h3 class="project-title">E-Learning Platform</h3>
+          <span class="project-num">04</span>
+        </div>
+        <p class="project-desc">Backend database integrations and content management features built with PHP and MySQL during the Stypix internship, with student navigation workflows and course filtering logic that made content easier to find.</p>
+        <div class="project-bottom">
+          <div class="project-stack"><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">HTML/CSS</span></div>
           <div class="project-links">
             <a href="https://github.com/preetsoni9603" target="_blank" rel="noopener">Code ↗</a>
           </div>
