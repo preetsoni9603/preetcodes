@@ -206,7 +206,7 @@
         <h3>Want the full picture?</h3>
         <p>Full experience, education, and skills in one page</p>
       </div>
-      <a class="btn btn-primary" href="/Preet%20Resume.pdf?v=2026-10" download="Preet_Soni_Resume.pdf">Download Resume</a>
+      <a class="btn btn-primary" href="/Preet_Soni_Resume.pdf?v=2026-12" download="Preet_Soni_Resume.pdf">Download Resume</a>
     </div>
   </div>
 </section>
